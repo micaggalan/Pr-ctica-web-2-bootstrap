@@ -2,3 +2,8 @@ body{
     background-color: black;
     color: antiquewhite;
 }
+@media (width >= 700px){
+    #carouselExample{
+        width: 500px;
+    }
+}
