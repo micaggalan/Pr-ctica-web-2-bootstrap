@@ -4,6 +4,12 @@ body{
 }
 @media (width >= 700px){
     #carouselExample{
-        width: 500px;
+        width: 40vw;
+    }
+    #contenedor-carousel{
+        justify-content: center;
+    }
+    h1{
+        color: red;
     }
 }
